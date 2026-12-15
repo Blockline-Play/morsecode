@@ -1,0 +1,25 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="radio_on_number_drag" id="WzGJ6Wg!,;^nT/+R)YE|" x="-499" y="-269"><value name="HANDLER_DRAG_PARAM_receivedNumber"><block type="argument_reporter_number" id="wF#3dda~oKjuVGT/J!?3" deletable="false"><mutation localizationname="radio.onReceivedNumber|handlerParam|receivedNumber"></mutation><field name="VALUE">receivedNumber</field></block></value><statement name="HANDLER"><block type="controls_if" id="lJ$ka3#?FIyx62.(Nc@b"><mutation elseif="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="Eg-7yor7tlA`Ld3.is2Y"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="X(rU4?My?PZ;:|{i;~dl"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="xUNOj;%O`dD0J[l,Rz}?"><field name="NUM">0</field></shadow><block type="argument_reporter_number" id="L?+ICGe`oH6TboC.qwYh"><mutation localizationname="radio.onReceivedNumber|handlerParam|receivedNumber"></mutation><field name="VALUE">receivedNumber</field></block></value><value name="B"><shadow type="math_number" id="`_0ZBtouwhnp;Au-tu4-"><field name="NUM">0</field></shadow></value></block></value><statement name="DO0"><block type="device_show_leds" id="#OlHv(b.8!rJ!B7]-vcw"><field name="LEDS">`
+        . . . . . 
+        . . # . . 
+        . # # # . 
+        . . # . . 
+        . . . . .
+        `</field><next><block type="device_pause" id="L+YcUGB;l|9L5OMrJ/vZ"><value name="pause"><shadow type="timePicker" id="%M8yE_E~{p,W6g``*ZVC"><field name="ms">100</field></shadow></value><next><block type="device_clear_display" id="s%YFCHeLr3[U:l/=,k9M"></block></next></block></next></block></statement><value name="IF1"><shadow type="logic_boolean" id="zQ,+H{*ZWr?g^UK5glw_"><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="C8i`TrurkoA]+AM28/lv"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="wfVDpX}yt:OCM^ATY)(Y"><field name="NUM">0</field></shadow><block type="argument_reporter_number" id="fF?Jkxbt/,o*ee~|{}hN"><mutation localizationname="radio.onReceivedNumber|handlerParam|receivedNumber"></mutation><field name="VALUE">receivedNumber</field></block></value><value name="B"><shadow type="math_number" id="Y6V{yqE:Yf-puPx.+V=:"><field name="NUM">1</field></shadow></value></block></value><statement name="DO1"><block type="device_show_leds" id="Nis_nl]8?Hui?v_pL|1#"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        # # # # # 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_pause" id="Xu`W17:,HgoZ%mSoH{SK"><value name="pause"><shadow type="timePicker" id="dvp{UNv4s/5*1MZE6|^p"><field name="ms">100</field></shadow></value><next><block type="device_clear_display" id="u}|onlO0Y2AUL7{@}A/y"></block></next></block></next></block></statement></block></statement></block><block type="device_button_event" id="(7gMpxO0K![a#)/*ia{K" x="65" y="-274"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="radio_datagram_send" id="}K{GTGY,eZJOFwK9OGK."><value name="value"><shadow type="math_number" id="7XM|V~~n^+7c3J$}D+qB"><field name="NUM">0</field></shadow></value><next><block type="device_show_leds" id="U/sZ1O!-T52XkWgfTK#$"><field name="LEDS">`
+        . . . . . 
+        . . # . . 
+        . # # # . 
+        . . # . . 
+        . . . . .
+        `</field></block></next></block></statement></block><block type="pxt-on-start" id="%VF/M_8((BkO^j*Tx)v/" x="-281" y="-151"><statement name="HANDLER"><block type="radio_set_group" id="Fm5IBgs+nyxhuX29s;7q"><value name="ID"><shadow type="math_number_minmax" id=":L-qf_EDt7@2nkSwT/%_"><mutation min="0" max="255" label="Id" precision="0"></mutation><field name="SLIDER">0</field></shadow></value></block></statement></block><block type="device_button_event" id="/|oe1K6!wOBqV@i1wf=s" x="63" y="78"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="radio_datagram_send" id="qA-DHxIzJk[b!QE%7O^S"><value name="value"><shadow type="math_number" id="T`C;Lt]A)SPe-3E0P]!6"><field name="NUM">1</field></shadow></value><next><block type="device_show_leds" id="kNV}j7ZslHH_`.fT*g(x"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        # # # # # 
+        . . . . . 
+        . . . . .
+        `</field></block></next></block></statement></block></xml>
